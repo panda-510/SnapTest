@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+dist-ssr/
+src-tauri/target/
+src-tauri/gen/
+
+# Tauri / local env
+*.local
+.DS_Store
+Thumbs.db
+
+# Generated test artifacts
+*.db
+*.db-wal
+*.db-shm
+*.xlsx

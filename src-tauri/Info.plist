@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>NSScreenCaptureUsageDescription</key>
+    <string>SnapTest needs Screen Recording permission to capture full-screen, active-window, and selected-region screenshots during manual QA testing.</string>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>SnapTest optionally reads the active browser tab URL when capturing screenshots during web QA testing.</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+</dict>
+</plist>
