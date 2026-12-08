@@ -21,8 +21,8 @@ pub fn show_toolbar(app: &AppHandle) -> AppResult<()> {
         (cfg.toolbar_position.clone(), cfg.toolbar_collapsed)
     };
 
-    let width = if collapsed { 364.0 } else { 768.0 };
-    let _ = win.set_size(tauri::LogicalSize::new(width, 58.0));
+    let width = if collapsed { 370.0 } else { 790.0 };
+    let _ = win.set_size(tauri::LogicalSize::new(width, 62.0));
 
     if let Some(pos) = saved_pos {
         if is_position_visible_on_tauri_monitors(&win, &pos) {
@@ -45,7 +45,7 @@ fn position_toolbar_default(win: &WebviewWindow) {
         let size = monitor.size();
         let pos = monitor.position();
         let scale = monitor.scale_factor();
-        let bar_w_px = (768.0 * scale) as i32;
+        let bar_w_px = (790.0 * scale) as i32;
         let x = pos.x + ((size.width as i32 - bar_w_px) / 2);
         let y = pos.y + (28.0 * scale) as i32;
         let _ = win.set_position(PhysicalPosition::new(x, y));
@@ -137,11 +137,11 @@ pub fn open_or_focus_window(
             "session" => (
                 "SnapTest — Session",
                 "index.html?window=session".to_string(),
-                460.0,
-                540.0,
-                420.0,
-                460.0,
-                false,
+                480.0,
+                630.0,
+                440.0,
+                520.0,
+                true,
                 true,
                 false,
             ),
@@ -216,8 +216,8 @@ pub fn open_post_capture_panel(app: &AppHandle, screenshot_id: &str) -> AppResul
     }
 
     let url = format!("index.html?window=post-capture&screenshotId={}", screenshot_id);
-    let panel_w = 412.0;
-    let panel_h = 376.0;
+    let panel_w = 424.0;
+    let panel_h = 408.0;
 
     let win = WebviewWindowBuilder::new(app, "post-capture", WebviewUrl::App(url.into()))
         .title("SnapTest — Quick Review")
